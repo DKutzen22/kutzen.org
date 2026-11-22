@@ -8,7 +8,7 @@ Live site: [**kutzen.org**](https://www.kutzen.org) · Repository: [**DKutzen22/
 
 ## Overview & Vision
 
-As articulated in [`VISION.md`](VISION.md), this website is built around a distinct central idea:
+As articulated in [`.agents/context/site-vision.md`](.agents/context/site-vision.md), this website is built around a distinct central idea:
 
 > **"Half polished portfolio and half notebook, with room for the research and projects I love."**
 
@@ -85,11 +85,12 @@ kutzen.org/
 │   ├── docs/               # PDF documents (Dalton_Kutzen-Resume.pdf, CV.pdf)
 │   └── images/             # Portraits (headshot_1.jpg, headshot_2.jpg, logo.svg)
 │
-├── VISION.md               # Guiding vision, priorities, and non-goals
-├── DESIGN.md               # Complete design system and styling reference
-├── CONTENT.md              # Voice, factual integrity, and editorial guidelines
-├── ARCHITECTURE.md         # Full sitemap, routing tables, and asset inventory
-└── AGENTS.md               # Working standards and boundaries for AI agents
+├── .agents/
+│   ├── context/            # Canonical reference specs (vision, architecture, design, content)
+│   ├── local-rules/        # Project-specific AI agent guardrails (Quarto, style, integrity)
+│   ├── memory/             # Project architectural decisions and empirical quirks
+│   └── state/              # Active handoff and roadmap tracking
+└── GEMINI.md               # Root entrypoint for AI agent instructions
 ```
 
 ---

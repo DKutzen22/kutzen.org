@@ -2,3 +2,12 @@
 /_site/
 **/*.quarto_ipynb
 planning.md
+
+# Local .agents ephemeral state
+.agents/state/*.tmp.md
+.agents/state/scratch-*
+
+# Explicitly track repo-local context (excluding central symlink)
+!.agents/context/
+!.agents/context/**
+.agents/context/repo-governance-spec.md
