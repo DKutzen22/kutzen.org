@@ -27,7 +27,7 @@ My photographs, poems, and other creative writing are
 © Dalton Kutzen. All rights reserved unless otherwise noted.
 
 For republication, adaptation, or other permissions, please
-[contact me](/contact).
+[contact me](contact.qmd).
 
 ## Software
 

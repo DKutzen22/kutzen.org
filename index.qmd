@@ -33,3 +33,10 @@ and getting lost in a story.
 
 Feel free to poke around and see what I’ve been working on. This is where I share projects, notes on what I’m learning, and whatever else catches my curiosity.
 
+::: {.mt-4 .pt-2 .d-flex .flex-wrap .gap-2 .justify-content-center}
+[Projects & Software →](projects/index.qmd){.btn .btn-outline-primary .btn-sm}
+[Reading Frames (Blog) →](blog/index.qmd){.btn .btn-outline-primary .btn-sm}
+[About & Background →](about.qmd){.btn .btn-outline-primary .btn-sm}
+[Résumé & CV →](cv.qmd){.btn .btn-outline-primary .btn-sm}
+:::
+

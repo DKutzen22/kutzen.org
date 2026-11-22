@@ -1,24 +1,46 @@
 ---
-title: ""
+title: "Résumé and CV"
 pagetitle: "Résumé and CV"
-toc: false
+toc: true
 ---
 
-## Résumé
-
-A concise overview of my education, experience, technical skills,
-and selected projects.
-
+::: {.d-flex .flex-wrap .gap-2 .my-3}
 [View résumé (PDF)](/assets/docs/Dalton_Kutzen-Resume.pdf){.btn .btn-primary}
+[View academic CV (PDF)](/assets/docs/Dalton_Kutzen-CV.pdf){.btn .btn-outline-primary}
+:::
 
-## Curriculum Vitae
+*A concise overview is provided below for mobile and quick reference. For complete coursework, honors, and detailed history, download the full documents above.*
 
-A more detailed record of my academic background, research,
-and related activities.
+## Education
 
-[View academic CV (PDF)](/assets/docs/Dalton_Kutzen-CV.pdf){.btn .btn-primary}
+**Brigham Young University** · Provo, UT  
+*B.S. Molecular Biology* | Jan 2025 – Apr 2028 (Expected)
+
+## Research & Professional Experience
+
+### Bioinformatics Researcher
+**Terooatea Lab**, Brigham Young University · *Aug 2026 – Present*  
+- Developing computational benchmark evaluations for high-dimensional single-cell RNA-seq (scRNA-seq) and pooled Perturb-seq screens (*anchor-op*).
+- Evaluating whether additive-input models generalize to unseen perturbation targets in pooled genetic screens.
+
+### Research Assistant
+**Grose Lab**, Brigham Young University · *Sep 2025 – Present*  
+- Culturing bacteriophages with bacterial hosts; conducting plaque and spot assays to evaluate phage activity and host interactions.
+- Building the *Phantom* Snakemake workflow for reproducible phage genome annotation and comparative synteny analysis.
+- Integrating wet-lab microbiology with computational genomics to investigate phage diversity and therapeutic potential.
+
+### IT Service Desk Supervisor
+**College of Life Sciences**, Brigham Young University · *Jan 2025 – Present* (Supervisor since May 2026)  
+- Mentoring student technicians and standardizing IT support across Life Sciences infrastructure.
+- Driving internal automation, systems documentation, and reporting initiatives.
+
+## Technical Skills
+
+- **Computational Biology:** Single-cell transcriptomics, Perturb-seq analysis, comparative genomics, Snakemake, Conda, Biopython.
+- **Programming & Data Analysis:** Python, R, Bash, SQL, Git, pandas, tidyverse, ggplot2, Quarto, Typst.
+- **Wet Lab:** Phage/bacterial culturing, plaque & spot assays, host range testing, media preparation, agarose gel electrophoresis.
+- **Systems & Infrastructure:** Linux server administration (Debian/Ubuntu), Proxmox VE, Docker, container networking.
 
 ---
 
-For questions about my experience or potential collaborations,
-please [get in touch](contact.qmd).
+For questions about my experience or potential collaborations, please [get in touch](contact.qmd).

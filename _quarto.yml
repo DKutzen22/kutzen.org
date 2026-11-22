@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - "brand/images/*"
 
   preview:
     port: 4200
@@ -49,7 +51,7 @@ website:
       <a class="footer-icon me-1" href="https://linkedin.com/in/daltonkutzen" title="LinkedIn" target="_blank" rel="noopener">{{< fa brands linkedin >}}</a>
       <a class="footer-icon me-1" href="https://github.com/dkutzen22" title="Github" target="_blank" rel="noopener">{{< fa brands github >}}</a>
       <a class="footer-icon me-1" href="https://orcid.org/0009-0009-2643-8127" title="ORCID" target="_blank" rel="noopener">{{< ai orcid >}}</a>
-      <a class="footer-icon me-1" href="https://scholar.google.com/citations?user=CIkLbu4AAAAJ" title="Google Scholar" target="_blank"rel="noopener">{{< ai google-scholar >}}</a>
+      <a class="footer-icon me-1" href="https://scholar.google.com/citations?user=CIkLbu4AAAAJ" title="Google Scholar" target="_blank" rel="noopener">{{< ai google-scholar >}}</a>
     
     right: 
       - text: "Accessibility"
@@ -63,7 +65,7 @@ website:
         href: license.qmd
       - icon: rss
         aria-label: "RSS Feed"
-        href: blog.xml
+        href: blog/index.xml
 
 format:
   
