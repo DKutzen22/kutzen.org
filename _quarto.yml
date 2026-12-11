@@ -31,8 +31,9 @@ website:
         text: Projects
       - href: blog/index.qmd
         text: Blog
-      - href: "https://shelf.kutzen.org/"
+      - href: "https://shelf.kutzen.org/books"
         text: Shelf
+        target: _blank
       - href: cv.qmd
         text: CV
       - href: contact.qmd
