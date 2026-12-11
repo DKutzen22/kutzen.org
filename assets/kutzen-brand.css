@@ -166,7 +166,7 @@ body.quarto-dark {
 
 .site-header .navbar {
   width: 100%;
-  padding: 0 1em;
+  padding: 17px 1em;
   display: flex;
   align-items: center;
   justify-content: space-between;
