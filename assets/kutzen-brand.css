@@ -151,7 +151,8 @@ body.quarto-dark {
 
 /* ==========================================================================
    Subdomain Header & Footer Chrome (.site-header / .site-footer)
-   Scoped so Quarto's Bootstrap .navbar / .nav-footer remain untouched.
+   Matches Quarto's #quarto-header and .nav-footer pixel-for-pixel,
+   scoped so Quarto's Bootstrap .navbar / .nav-footer remain untouched.
    ========================================================================== */
 
 .site-header {
@@ -160,43 +161,46 @@ body.quarto-dark {
   position: sticky;
   top: 0;
   z-index: 40;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
-  min-height: var(--navbar-height);
-  padding-block: 0.5rem;
-  display: flex;
-  align-items: center;
+  font-family: var(--font-sans);
 }
 
 .site-header .navbar {
   width: 100%;
-  padding-inline: 1rem;
+  padding: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  font-family: var(--font-sans);
+}
+
+.site-header .navbar-container {
+  width: 100%;
+  padding: 0 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 3.5rem;
 }
 
 .site-header .navbar-brand-group {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
   min-width: 0;
 }
 
 .site-header .navbar-brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
   color: var(--navbar-text);
   text-decoration: none;
-  font-family: var(--font-heading);
+  font-family: var(--font-sans);
   font-size: 1.25rem;
-  font-weight: 500;
+  font-weight: 400;
   line-height: 1.5;
-  padding-block: 0.3125rem;
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+  margin-right: 0.5rem;
   white-space: nowrap;
-  letter-spacing: -0.01em;
 }
 
 .site-header .navbar-brand:hover {
@@ -205,8 +209,9 @@ body.quarto-dark {
 }
 
 .site-header .navbar-logo {
-  max-height: 28px;
+  max-height: 24px;
   width: auto;
+  padding-right: 4px;
 }
 
 [data-theme='light'] .logo-dark {
@@ -221,6 +226,7 @@ body.quarto-dark {
   color: var(--navbar-text);
   opacity: 0.5;
   font-size: 0.95rem;
+  margin-right: 0.5rem;
 }
 
 .site-header .subdomain-pill {
@@ -245,68 +251,62 @@ body.quarto-dark {
 .site-header .navbar-right {
   display: flex;
   align-items: center;
-  gap: 1rem;
   margin-left: auto;
 }
 
 .site-header .navbar-nav {
   display: flex;
+  flex-direction: row;
   align-items: center;
   list-style: none;
   margin: 0;
   padding: 0;
-  gap: 0.25rem;
 }
 
 .site-header .navbar-nav-link {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.35rem 0.65rem;
-  border-radius: var(--radius-md);
+  display: block;
+  padding: 0.5rem 0.5rem;
   color: var(--navbar-text);
   font-family: var(--font-sans);
-  font-size: 0.92rem;
-  font-weight: 600;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
   text-decoration: none;
   white-space: nowrap;
-  transition: color var(--transition-tactile), background-color var(--transition-tactile);
+  transition: color 0.15s ease-in-out;
 }
 
 .site-header .navbar-nav-link:hover {
   color: var(--navbar-hover);
-  background-color: rgba(255, 255, 255, 0.08);
   text-decoration: none;
 }
 
 .site-header .navbar-nav-link[aria-current='page'] {
-  color: var(--navbar-active);
-  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--navbar-hover);
 }
 
 .site-header .navbar-tools {
   display: flex;
   align-items: center;
-  gap: 0.35rem;
+  margin-left: 0.5em;
+  gap: 0.15rem;
 }
 
 .site-header .tool-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2rem;
-  height: 2rem;
+  padding: 0.25rem 0.35rem;
   background: transparent;
   border: none;
-  border-radius: var(--radius-md);
   color: var(--navbar-text);
   cursor: pointer;
   text-decoration: none;
-  transition: color var(--transition-tactile), background-color var(--transition-tactile);
+  transition: color 0.15s ease-in-out;
 }
 
 .site-header .tool-btn:hover {
   color: var(--navbar-hover);
-  background-color: rgba(255, 255, 255, 0.08);
 }
 
 [data-theme='light'] .icon-sun {
