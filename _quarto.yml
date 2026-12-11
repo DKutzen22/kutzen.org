@@ -31,8 +31,8 @@ website:
         text: Projects
       - href: blog/index.qmd
         text: Blog
-      - href: "https://books.kutzen.org/"
-        text: Books
+      - href: "https://shelf.kutzen.org/"
+        text: Shelf
       - href: cv.qmd
         text: CV
       - href: contact.qmd
@@ -78,7 +78,10 @@ format:
       dark: [darkly, assets/custom.scss]
     brand: brand/_brand.yml
     respect-user-color-scheme: true
-    css: assets/styles.css
+    css:
+      - assets/kutzen-brand.css
+      - assets/styles.css
+    include-after-body: assets/theme-sync.html
     axe: true
     
     syntax-highlighting: breeze
