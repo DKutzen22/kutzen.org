@@ -1,45 +1,27 @@
 ---
 title: "Résumé and CV"
 pagetitle: "Résumé and CV"
-toc: true
+toc: false
 ---
 
 ::: {.d-flex .flex-wrap .gap-2 .my-3}
-[View résumé (PDF)](https://cv.kutzen.org/resume){.btn .btn-primary}
-[View academic CV (PDF)](https://cv.kutzen.org/){.btn .btn-outline-primary}
+[View résumé (PDF)](https://cv.kutzen.org/resume){.btn .btn-primary target="_blank"}
+[View academic CV (PDF)](https://cv.kutzen.org/){.btn .btn-outline-primary target="_blank"}
 :::
 
-*A concise overview is provided below for mobile and quick reference. For complete coursework, honors, and detailed history, download the full documents above.*
-
-## Education
-
-**Brigham Young University** · Provo, UT  
-*B.S. Molecular Biology* | Jan 2025 – Apr 2028 (Expected)
-
-## Research & Professional Experience
-
-### Bioinformatics Researcher
-**Terooatea Lab**, Brigham Young University · *Aug 2026 – Present*  
-- Developing computational benchmark evaluations for high-dimensional single-cell RNA-seq (scRNA-seq) and pooled Perturb-seq screens (*anchor-op*).
-- Evaluating whether additive-input models generalize to unseen perturbation targets in pooled genetic screens.
-
-### Research Assistant
-**Grose Lab**, Brigham Young University · *Sep 2025 – Present*  
-- Culturing bacteriophages with bacterial hosts; conducting plaque and spot assays to evaluate phage activity and host interactions.
-- Building the *Phantom* Snakemake workflow for reproducible phage genome annotation and comparative synteny analysis.
-- Integrating wet-lab microbiology with computational genomics to investigate phage diversity and therapeutic potential.
-
-### IT Service Desk Supervisor
-**College of Life Sciences**, Brigham Young University · *Jan 2025 – Present* (Supervisor since May 2026)  
-- Mentoring student technicians and standardizing IT support across Life Sciences infrastructure.
-- Driving internal automation, systems documentation, and reporting initiatives.
-
-## Technical Skills
-
-- **Computational Biology:** Single-cell transcriptomics, Perturb-seq analysis, comparative genomics, Snakemake, Conda, Biopython.
-- **Programming & Data Analysis:** Python, R, Bash, SQL, Git, pandas, tidyverse, ggplot2, Quarto, Typst.
-- **Wet Lab:** Phage/bacterial culturing, plaque & spot assays, host range testing, media preparation, agarose gel electrophoresis.
-- **Systems & Infrastructure:** Linux server administration (Debian/Ubuntu), Proxmox VE, Docker, container networking.
+```{=html}
+<div class="my-3">
+  <iframe
+    src="https://cv.kutzen.org/resume#view=FitH"
+    title="Dalton Kutzen — Résumé"
+    loading="lazy"
+    style="width: 100%; height: 82vh; min-height: 640px; border: 1px solid var(--bs-border-color, #dee2e6); border-radius: 0.5rem; background: #fff;"
+  ></iframe>
+  <p class="text-muted small mt-2">
+    Having trouble viewing the embedded PDF? Open the <a href="https://cv.kutzen.org/resume" target="_blank">résumé</a> or <a href="https://cv.kutzen.org/" target="_blank">academic CV</a> directly.
+  </p>
+</div>
+```
 
 ---
 
