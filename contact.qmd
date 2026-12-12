@@ -7,10 +7,10 @@ toc: false
 Have a question, a project idea, or something interesting to share?
 I’d love to hear from you.
 
-[Email me](mailto:dalton@kutzen.org){.btn .btn-primary target="_blank"}
+[Email me](mailto:dalton@kutzen.org){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 
 ---
 
 For software bugs, feature requests, or other problems with this site, please open an issue below. Email me for anything private.
 
-[Report a website issue](https://github.com/dkutzen22/kutzen.org/issues/new){.btn .btn-primary target="_blank"}
+[Report a website issue](https://github.com/dkutzen22/kutzen.org/issues/new){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
