@@ -5,8 +5,8 @@ toc: true
 ---
 
 ::: {.d-flex .flex-wrap .gap-2 .my-3}
-[View résumé (PDF)](/assets/docs/Dalton_Kutzen-Resume.pdf){.btn .btn-primary}
-[View academic CV (PDF)](/assets/docs/Dalton_Kutzen-CV.pdf){.btn .btn-outline-primary}
+[View résumé (PDF)](https://cv.kutzen.org/resume){.btn .btn-primary}
+[View academic CV (PDF)](https://cv.kutzen.org/){.btn .btn-outline-primary}
 :::
 
 *A concise overview is provided below for mobile and quick reference. For complete coursework, honors, and detailed history, download the full documents above.*

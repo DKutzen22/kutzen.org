@@ -10,8 +10,8 @@ toc: true
 
 ::: {.project-header}
 [View Source on GitHub](https://github.com/dkutzen22/papertrail){.btn .btn-primary target="_blank"}
-[View Dalton's Résumé](/assets/docs/Dalton_Kutzen-Resume.pdf){.btn .btn-outline-primary target="_blank"}
-[View Dalton's Academic CV](/assets/docs/Dalton_Kutzen-CV.pdf){.btn .btn-outline-primary target="_blank"}
+[View Dalton's Résumé](https://cv.kutzen.org/resume){.btn .btn-outline-primary target="_blank"}
+[View Dalton's Academic CV](https://cv.kutzen.org/){.btn .btn-outline-primary target="_blank"}
 :::
 
 ## Overview
@@ -130,4 +130,4 @@ Papertrail is published as an open-source template repository on GitHub under [D
 ## Links & Source Code
 
 - **GitHub Repository**: [github.com/dkutzen22/papertrail](https://github.com/dkutzen22/papertrail)
-- **Live Example**: [Dalton's Résumé (PDF)](/assets/docs/Dalton_Kutzen-Resume.pdf) & [Dalton's CV (PDF)](/assets/docs/Dalton_Kutzen-CV.pdf)
+- **Live Example**: [Dalton's Résumé (PDF)](https://cv.kutzen.org/resume) & [Dalton's CV (PDF)](https://cv.kutzen.org/)
