@@ -32,13 +32,21 @@ website:
         text: Projects
       - href: blog/index.qmd
         text: Blog
-      - href: "https://shelf.kutzen.org/books"
-        text: Shelf
-        target: _blank
       - href: cv.qmd
         text: CV
       - href: contact.qmd
         text: Contact
+      - text: More
+        menu:
+          - text: Docs
+            href: "https://docs.kutzen.org/"
+            target: _blank
+          - text: Datasets
+            href: "https://db.kutzen.org/"
+            target: _blank
+          - text: Shelf
+            href: "https://shelf.kutzen.org/"
+            target: _blank
 
     tools:
       - icon: github
