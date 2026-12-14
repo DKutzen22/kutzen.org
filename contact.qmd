@@ -14,4 +14,4 @@ I’d love to hear from you.
 
 For software bugs, feature requests, or other problems with this site, please open an issue below. Email me for anything private.
 
-[Report a website issue](https://github.com/dkutzen22/kutzen.org/issues/new){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[Report a website issue](https://github.com/kutzen-org/kutzen.org/issues/new){.btn .btn-primary target="_blank" rel="noopener noreferrer"}

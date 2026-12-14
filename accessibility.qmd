@@ -25,7 +25,7 @@ do not currently claim conformance with a specific accessibility standard.
 
 ## Report a problem
 
-If you encounter a barrier while using this website, please open an issue on this website's [Github](https://github.com/DKutzen22/kutzen.org/issues/new)
+If you encounter a barrier while using this website, please open an issue on this website's [Github](https://github.com/kutzen-org/kutzen.org/issues/new)
 
 If possible, include:
 

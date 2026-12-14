@@ -51,7 +51,7 @@ website:
     tools:
       - icon: github
         text: Source Code
-        href: "https://github.com/DKutzen22/kutzen.org"
+        href: "https://github.com/kutzen-org/kutzen.org"
 
   page-footer:  
     

@@ -2,7 +2,7 @@
 
 The personal website, scientific portfolio, and creative notebook of **Dalton Kutzen** — molecular biology student and bioinformatics researcher at Brigham Young University.
 
-Live site: [**kutzen.org**](https://www.kutzen.org) · Repository: [**DKutzen22/kutzen.org**](https://github.com/DKutzen22/kutzen.org)
+Live site: [**kutzen.org**](https://www.kutzen.org) · Repository: [**kutzen-org/kutzen.org**](https://github.com/kutzen-org/kutzen.org)
 
 ---
 
