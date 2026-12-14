@@ -21,7 +21,7 @@ For republication, adaptation, or other permissions, please [contact me](contact
 
 ## Logo and brand marks
 
-The crest logo artwork ([/brand/images/logo-light.svg](logo-light.svg) and [/brand/images/logo-dark.svg](logo-dark.svg) across *.kutzen.org subdomains) is © 2026 Dalton Kutzen. All rights reserved. It is excluded from any open-source or Creative Commons licenses covering repository code or written content.
+The crest logo artwork ([logo-light.svg](https://www.kutzen.org/brand/images/logo-light.svg) and [logo-dark.svg](https://www.kutzen.org/brand/images/logo-dark.svg) across *.kutzen.org subdomains) is © 2026 Dalton Kutzen. All rights reserved. It is excluded from any open-source or Creative Commons licenses covering repository code or written content.
 
 ## Software and repositories
 
