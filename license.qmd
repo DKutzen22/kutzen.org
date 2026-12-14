@@ -5,44 +5,44 @@ toc: false
 
 ## Blog posts and educational material
 
-Unless otherwise noted, my blog posts and original educational diagrams
-are licensed under the
-[Creative Commons Attribution-ShareAlike 4.0 International
-license](https://creativecommons.org/licenses/by-sa/4.0/).
-
+Unless otherwise noted, my blog posts and original educational diagrams are licensed under the [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ::: {.my-4 .text-center}
-{{< fa brands creative-commons size=2xl >}}
-{{< fa brands creative-commons-by size=2xl >}}
-{{< fa brands creative-commons-sa size=2xl >}}
+{{< fa brands creative-commons size=2xl >}} {{< fa brands creative-commons-by size=2xl >}} {{< fa brands creative-commons-sa size=2xl >}}
 :::
 
+Photographs, poems, personal likeness, and third-party material are excluded from this license unless explicitly marked otherwise.
 
-Photographs, poems, and third-party material are excluded from this
-license unless explicitly marked otherwise.
+## Photography, poetry, and personal likeness
 
-## Photography and poetry
+My photographs, poems, other creative writing, personal headshots, and CV/résumé documents (`cv.kutzen.org`) are © 2026 Dalton Kutzen. All rights reserved unless otherwise noted.
 
-My photographs, poems, and other creative writing are
-© Dalton Kutzen. All rights reserved unless otherwise noted.
+For republication, adaptation, or other permissions, please [contact me](contact.qmd).
 
-For republication, adaptation, or other permissions, please
-[contact me](contact.qmd).
+## Logo and brand marks
 
-## Software
+The crest logo artwork (`/brand/images/logo-light.svg` and `logo-dark.svg` across `*.kutzen.org` subdomains) is © 2026 Dalton Kutzen. All rights reserved. It is excluded from any open-source or Creative Commons licenses covering repository code or written content.
 
-Software projects are governed by the licenses in their respective
-repositories. The blog’s Creative Commons license does not apply
-to software unless explicitly stated.
+## Software and repositories
 
-## Logo
+Software projects and site source repositories are governed by the `LICENSE` file in each respective repository. Repositories without a `LICENSE` file are © 2026 Dalton Kutzen, all rights reserved, unless explicitly stated otherwise. The blog’s Creative Commons license does not apply to software unless explicitly stated.
 
-The [logo](/brand/images/logo-light.svg) artwork is © 2026 Dalton Kutzen. All rights reserved.
-It is excluded from the licenses covering this repository’s
-code and written content.
+## Technical documentation (`docs.kutzen.org`)
 
-## Other material
+Project documentation hosted at [docs.kutzen.org](https://docs.kutzen.org) for **PHANTOM**, **Pharos**, and **Synapse** is synced from each project’s upstream repository and is governed by the license in that upstream repository unless otherwise noted.
 
-Third-party material remains subject to its own terms.
-Other original material is all rights reserved unless otherwise noted.
+## Datasets and archives (`db.kutzen.org`)
 
+Original archive packaging, catalog code, and documentation hosted at [db.kutzen.org](https://db.kutzen.org) are governed by the repository license, while packaged datasets follow the license specified per dataset release. Bundled or referenced upstream bioinformatics databases remain subject to their original authors’ licenses and citation requirements.
+
+## Media shelf and notes (`shelf.kutzen.org`)
+
+Original reading, listening, and watching notes at [shelf.kutzen.org](https://shelf.kutzen.org) are © 2026 Dalton Kutzen (all rights reserved unless otherwise noted), while the site’s source code is licensed under the MIT License in its repository. Book, album, and show cover images and bibliographic/tracklist metadata are the property of their respective publishers, artists, and data providers (including Open Library, Google Books, Longitood, Spotify, ISBNdb, Wikimedia, and Amazon/IMDb), displayed solely for personal cataloging and commentary.
+
+## Third-party APIs and external data (`concerts.kutzen.org`)
+
+Upcoming concert listings at [concerts.kutzen.org](https://concerts.kutzen.org) incorporate event, venue, and artist data retrieved from the **JamBase Data API** and the **Spotify Web API**. All third-party event and catalog data remains subject to each provider’s respective terms of service and copyright.
+
+## Third-party software, fonts, and icons
+
+These sites rely on open-source tools, libraries, fonts, and icon sets—including Quarto, Astro, Starlight, Bootstrap, Font Awesome, Academicons, Google Fonts (`Raleway`, `Nunito`, `Lato`, `IBM Plex Mono`), Mermaid, Mol\*, and Pyodide—each of which remains governed by its own license.
