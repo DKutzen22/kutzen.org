@@ -73,7 +73,7 @@ kutzen.org/
 ├── poem.qmd                # Creative writing notebook (serif poetry display)
 │
 ├── accessibility.qmd       # Accessibility commitment & feedback reporting
-├── license.qmd             # Content licensing details (CC BY-SA 4.0)
+├── license.qmd             # Ecosystem licensing details (CC BY-SA 4.0, MIT, & third-party notices)
 ├── 404.qmd                 # Custom error page
 │
 ├── brand/
